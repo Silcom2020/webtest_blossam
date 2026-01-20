@@ -1,0 +1,43 @@
+/* CSS変数で色とサイズを管理 */
+:root {
+  --color-primary: #8B5A3C;
+  --color-accent-peach: #F4A261;
+  --color-neutral-800: #1F2937;
+  --color-neutral-500: #6B7280;
+  --color-neutral-200: #E5E7EB;
+  
+  --spacing-section: 6rem;
+  --spacing-container: 1.5rem;
+  --border-radius: 0.5rem;
+  --transition: all 0.3s ease;
+}
+
+/* 再利用可能なコンポーネントクラス */
+.btn-primary {
+  @apply bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold tracking-wide hover:opacity-90 transition-opacity;
+}
+
+.section-container {
+  @apply max-w-6xl mx-auto px-6;
+}
+
+.section-title {
+  @apply text-3xl font-bold dark:text-white mb-4;
+}
+
+.card-base {
+  @apply bg-white dark:bg-neutral-800 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow;
+}
+
+.icon-primary {
+  @apply material-symbols-outlined text-primary text-3xl;
+}
+
+/* グリッドレイアウト用のユーティリティ */
+.grid-features {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-12;
+}
+
+.grid-services {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6;
+}

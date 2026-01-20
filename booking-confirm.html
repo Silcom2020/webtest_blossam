@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html class="light" lang="ja">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Booking Confirmed | Aroma Salon Blossom</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-neutral-800 dark:text-neutral-200 antialiased">
+    <!-- TopNavBar -->
+    <header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="text-primary">
+                    <span class="material-symbols-outlined text-3xl">spa</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-widest uppercase dark:text-white">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">Blossom</a>
+                </h1>
+            </div>
+            <nav>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html#service">Service</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="products.html">Products</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="staff.html">Staff</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="faq.html">FAQ</a>
+                <a class="bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold tracking-wide hover:opacity-90 transition-opacity" href="index.html#booking">
+                    Reserve
+                </a>
+            </nav>
+            <div class="md:hidden">
+                <span class="material-symbols-outlined">menu</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Confirmation Section -->
+        <section class="py-24 bg-white dark:bg-neutral-900">
+            <div class="max-w-3xl mx-auto px-6">
+                <div class="confirmation-card">
+                    <!-- Success Icon -->
+                    <div class="confirmation-icon">
+                        <span class="material-symbols-outlined">check_circle</span>
+                    </div>
+
+                    <!-- Title -->
+                    <div class="text-center mb-8">
+                        <h1 class="text-3xl font-bold dark:text-white mb-4">ご予約ありがとうございます</h1>
+                        <p class="text-neutral-500 leading-relaxed">
+                            ご予約が完了いたしました。<br/>
+                            確認メールをお送りしておりますので、ご確認ください。
+                        </p>
+                    </div>
+
+                    <!-- Booking Number -->
+                    <div class="text-center mb-8">
+                        <p class="text-sm text-neutral-500 mb-2">予約番号</p>
+                        <span class="booking-number">BLS-2024-0120</span>
+                    </div>
+
+                    <!-- Booking Details -->
+                    <div class="booking-details">
+                        <div class="detail-row">
+                            <span class="detail-label">お名前</span>
+                            <span class="detail-value">山田 太郎 様</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">メールアドレス</span>
+                            <span class="detail-value">example@mail.com</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">ご予約日時</span>
+                            <span class="detail-value">2024年1月25日(木) 14:00</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">メニュー</span>
+                            <span class="detail-value">Aroma Treatment (60min)</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">料金</span>
+                            <span class="detail-value">¥8,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Important Notes -->
+                    <div class="mt-8 p-6 bg-background-light rounded-lg">
+                        <h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary">info</span>
+                            ご来店前のご案内
+                        </h3>
+                        <ul class="space-y-3 text-sm text-neutral-600 leading-relaxed">
+                            <li class="flex gap-2">
+                                <span class="material-symbols-outlined text-primary" style="font-size: 1.25rem;">schedule</span>
+                                <span>ご予約時間の10分前にご来店ください。</span>
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="material-symbols-outlined text-primary" style="font-size: 1.25rem;">checkroom</span>
+                                <span>施術着をご用意しておりますので、お着替えは不要です。</span>
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="material-symbols-outlined text-primary" style="font-size: 1.25rem;">restaurant</span>
+                                <span>施術前2時間は、お食事を控えていただくことをおすすめします。</span>
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="material-symbols-outlined text-primary" style="font-size: 1.25rem;">water_drop</span>
+                                <span>施術後は、水分補給を十分に行ってください。</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Cancellation Policy -->
+                    <div class="mt-6 p-6 bg-accent-peach/10 rounded-lg border border-accent-peach/20">
+                        <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-accent-peach">warning</span>
+                            キャンセルポリシー
+                        </h3>
+                        <p class="text-sm text-neutral-600 leading-relaxed">
+                            ご予約日の前日までにご連絡いただければ、キャンセル料は発生いたしません。<br/>
+                            当日キャンセルの場合は、施術料金の50%をキャンセル料として頂戴いたします。<br/>
+                            変更・キャンセルのご連絡は、お電話(03-1234-5678)にて承っております。
+                        </p>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+                        <a class="inline-flex items-center justify-center bg-primary text-white rounded-full px-8 py-3 font-bold hover:opacity-90 transition-opacity" href="index.html">
+                            <span class="material-symbols-outlined mr-2">home</span>
+                            トップページへ
+                        </a>
+                        <a class="inline-flex items-center justify-center border-2 border-primary text-primary rounded-full px-8 py-3 font-bold hover:bg-primary hover:text-white transition-all" href="index.html#access">
+                            <span class="material-symbols-outlined mr-2">location_on</span>
+                            アクセス情報
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Additional Info -->
+        <section class="py-16 bg-background-light dark:bg-background-dark">
+            <div class="max-w-4xl mx-auto px-6 text-center">
+                <h2 class="text-2xl font-bold dark:text-white mb-6">ご不明な点がございましたら</h2>
+                <p class="text-neutral-500 mb-6 leading-relaxed">
+                    ご予約内容の変更やご質問がございましたら、<br/>
+                    お気軽にお問い合わせください。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-2xl">call</span>
+                        <div class="text-left">
+                            <p class="text-xs text-neutral-400">お電話でのお問い合わせ</p>
+                            <p class="font-bold text-lg">03-1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-2xl">mail</span>
+                        <div class="text-left">
+                            <p class="text-xs text-neutral-400">メールでのお問い合わせ</p>
+                            <p class="font-bold text-lg">info@blossom-salon.jp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-background-light dark:bg-background-dark border-t border-neutral-200 dark:border-neutral-800">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary">spa</span>
+                <span class="font-bold tracking-widest uppercase dark:text-white">Blossom</span>
+            </div>
+            <div class="flex gap-8">
+                <a class="text-neutral-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+                <a class="text-neutral-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+                <a class="text-neutral-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+            </div>
+            <p class="text-sm text-neutral-400">© 2024 Blossom Aroma Salon. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

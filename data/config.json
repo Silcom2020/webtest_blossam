@@ -1,0 +1,28 @@
+{
+  "site": {
+    "name": "Aroma Salon Blossom",
+    "url": "https://blossom-salon.com",
+    "language": "ja",
+    "charset": "utf-8"
+  },
+  "meta": {
+    "description": "心と身体を解きほぐすアロマサロンBlossom。100%天然オーガニック精油を使用した完全個室のプライベート空間で、あなただけの癒しの時間をお過ごしください。",
+    "keywords": "アロマサロン,リラクゼーション,オーガニック,プライベート,癒し",
+    "author": "Aroma Salon Blossom"
+  },
+  "contact": {
+    "phone": "03-1234-5678",
+    "email": "info@blossom-salon.com",
+    "address": "福島県喜多方市..."
+  },
+  "social": {
+    "instagram": "@blossom_salon",
+    "facebook": "BlossomSalon",
+    "line": "@blossom"
+  },
+  "business": {
+    "hours": "10:00-20:00",
+    "closed": "月曜日",
+    "reservation": "完全予約制"
+  }
+}

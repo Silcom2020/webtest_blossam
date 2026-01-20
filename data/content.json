@@ -1,0 +1,55 @@
+{
+  "site": {
+    "title": "Aroma Salon Blossom | 心と身体を解きほぐす、至福のひとときを。",
+    "description": "心と身体を解きほぐすアロマサロンBlossom"
+  },
+  "navigation": [
+    { "text": "Service", "href": "#service" },
+    { "text": "Products", "href": "products.html" },
+    { "text": "Staff", "href": "staff.html" },
+    { "text": "FAQ", "href": "faq.html" }
+  ],
+  "hero": {
+    "subtitle": "Blossom Aroma Salon",
+    "title": "心と身体を解きほぐす、至福のひとときを。"
+  },
+  "features": [
+    {
+      "icon": "water_drop",
+      "title": "100% Natural",
+      "description": "厳選されたオーガニック精油のみを使用。植物の生命力を肌で感じてください。"
+    },
+    {
+      "icon": "meeting_room", 
+      "title": "Private Room",
+      "description": "完全個室のプライベート空間。周りを気にせず、心ゆくまでお寛ぎいただけます。"
+    },
+    {
+      "icon": "self_improvement",
+      "title": "Tailor-made", 
+      "description": "その日の体調や気分に合わせて、施術内容をカスタマイズ。あなただけのケアを。"
+    }
+  ],
+  "services": [
+    {
+      "icon": "auto_awesome",
+      "title": "Aroma Treatment",
+      "description": "深いリラクゼーションをもたらす全身アロマトリートメント。"
+    },
+    {
+      "icon": "waves",
+      "title": "Head Spa", 
+      "description": "頭皮の凝りをほぐし、眼精疲労やストレスを和らげます。"
+    },
+    {
+      "icon": "eco",
+      "title": "Facial",
+      "description": "植物由来の成分で、肌本来の輝きを取り戻すフェイシャルケア。"
+    },
+    {
+      "icon": "favorite",
+      "title": "Body & Facial",
+      "description": "全身と顔のトータルケアで、究極の癒しをご提供します。"
+    }
+  ]
+}

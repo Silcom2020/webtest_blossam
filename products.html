@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html class="light" lang="ja">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Products | Aroma Salon Blossom</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-neutral-800 dark:text-neutral-200 antialiased">
+    <!-- TopNavBar -->
+    <header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="text-primary">
+                    <span class="material-symbols-outlined text-3xl">spa</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-widest uppercase dark:text-white">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">Blossom</a>
+                </h1>
+            </div>
+            <nav>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html#service">Service</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="products.html">Products</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html#price">Price</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html#access">Access</a>
+                <a class="bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold tracking-wide hover:opacity-90 transition-opacity" href="index.html#booking">
+                    Reserve
+                </a>
+            </nav>
+            <div class="md:hidden">
+                <span class="material-symbols-outlined">menu</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="py-24 bg-white dark:bg-neutral-900">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <span class="text-primary uppercase tracking-widest text-sm mb-4 block font-medium">Our Products</span>
+                <h2 class="text-4xl md:text-5xl font-bold dark:text-white mb-6">自然の恵みを、あなたのもとへ</h2>
+                <p class="text-neutral-500 max-w-2xl mx-auto leading-relaxed">
+                    厳選されたオーガニック素材から作られた、Blossomオリジナルのアロマ製品。<br/>
+                    サロンで使用している高品質な製品を、ご自宅でもお楽しみいただけます。
+                </p>
+            </div>
+        </section>
+
+        <!-- Category Filter -->
+        <section class="py-8 bg-background-light dark:bg-background-dark">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="flex justify-center gap-4 flex-wrap">
+                    <button class="category-btn active">All Products</button>
+                    <button class="category-btn">Essential Oils</button>
+                    <button class="category-btn">Skincare</button>
+                    <button class="category-btn">Gift Sets</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="py-16 bg-background-light dark:bg-background-dark">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Product 1: Lavender Oil -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-lavender.png" alt="Lavender Essential Oil"/>
+                            <div class="product-badge">Best Seller</div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Essential Oil</span>
+                            <h3 class="product-title">Lavender Essential Oil</h3>
+                            <p class="product-description">リラックス効果の高いラベンダーの精油。心を落ち着かせ、質の良い睡眠をサポートします。</p>
+                            <div class="product-footer">
+                                <span class="product-price">¥3,800</span>
+                                <button class="product-btn">
+                                    <span class="material-symbols-outlined">shopping_bag</span>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Rose Oil -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-rose.png" alt="Rose Essential Oil"/>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Essential Oil</span>
+                            <h3 class="product-title">Rose Essential Oil</h3>
+                            <p class="product-description">華やかなローズの香り。女性ホルモンのバランスを整え、肌に潤いを与えます。</p>
+                            <div class="product-footer">
+                                <span class="product-price">¥5,200</span>
+                                <button class="product-btn">
+                                    <span class="material-symbols-outlined">shopping_bag</span>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Eucalyptus Oil -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-eucalyptus.png" alt="Eucalyptus Essential Oil"/>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Essential Oil</span>
+                            <h3 class="product-title">Eucalyptus Essential Oil</h3>
+                            <p class="product-description">清涼感のあるユーカリの香り。呼吸を楽にし、集中力を高める効果があります。</p>
+                            <div class="product-footer">
+                                <span class="product-price">¥3,500</span>
+                                <button class="product-btn">
+                                    <span class="material-symbols-outlined">shopping_bag</span>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4: Facial Cream -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                <span class="material-symbols-outlined">spa</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Skincare</span>
+                            <h3 class="product-title">Botanical Facial Cream</h3>
+                            <p class="product-description">植物由来成分100%のフェイシャルクリーム。肌に潤いとハリを与えます。</p>
+                            <div class="product-footer">
+                                <span class="product-price">¥6,800</span>
+                                <button class="product-btn">
+                                    <span class="material-symbols-outlined">shopping_bag</span>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5: Body Lotion -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                <span class="material-symbols-outlined">water_drop</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Skincare</span>
+                            <h3 class="product-title">Hydrating Body Lotion</h3>
+                            <p class="product-description">全身に使える保湿ローション。軽やかなテクスチャーで素早く浸透します。</p>
+                            <div class="product-footer">
+                                <span class="product-price">¥4,500</span>
+                                <button class="product-btn">
+                                    <span class="material-symbols-outlined">shopping_bag</span>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6: Gift Set -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                <span class="material-symbols-outlined">redeem</span>
+                            </div>
+                            <div class="product-badge special">Limited</div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Gift Set</span>
+                            <h3 class="product-title">Relaxation Gift Set</h3>
+                            <p class="product-description">人気のアロマオイル3種とキャンドルのギフトセット。大切な方への贈り物に。</p>
+                            <div class="product-footer">
+                                <span class="product-price">¥12,000</span>
+                                <button class="product-btn">
+                                    <span class="material-symbols-outlined">shopping_bag</span>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 bg-white dark:bg-neutral-900">
+            <div class="max-w-4xl mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold dark:text-white mb-6">製品についてのご相談</h2>
+                <p class="text-neutral-500 mb-8 leading-relaxed">
+                    どの製品があなたに合うか分からない場合は、お気軽にご相談ください。<br/>
+                    専門スタッフが、あなたのお悩みに合わせた製品をご提案いたします。
+                </p>
+                <a class="inline-flex items-center justify-center bg-primary text-white rounded-full px-10 py-4 text-lg font-bold hover:scale-105 transition-transform duration-300" href="index.html#booking">
+                    <span class="material-symbols-outlined mr-2">mail</span>
+                    お問い合わせ
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-background-light dark:bg-background-dark border-t border-neutral-200 dark:border-neutral-800">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary">spa</span>
+                <span class="font-bold tracking-widest uppercase dark:text-white">Blossom</span>
+            </div>
+            <div class="flex gap-8">
+                <a class="text-neutral-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+                <a class="text-neutral-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+                <a class="text-neutral-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+            </div>
+            <p class="text-sm text-neutral-400">© 2024 Blossom Aroma Salon. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
